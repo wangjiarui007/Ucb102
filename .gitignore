@@ -1,0 +1,8 @@
+__pycache__/
+*.bak
+*.tmp
+*.lock
+.DS_Store
+Thumbs.db
+.env*
+.vscode/

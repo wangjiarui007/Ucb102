@@ -1,0 +1,10 @@
+﻿Item,Actual_mm,Screen_mm,Status
+ViaHole,0.3048,0.15,PASS
+ViaOD,0.50292,0.25,PASS
+ViaOD-Drill,0.19812,0.1,PASS
+ViaGap,0.321698,0.2,PASS
+PadHoleGap,0.754865,0.45,PASS
+MixedHoleGap,0.45302,0.2,PASS
+PTHSlot,0.70002,0.35,PASS
+Track,0.130175,0.1,PASS
+Ring,0.199987,0.15,PASS

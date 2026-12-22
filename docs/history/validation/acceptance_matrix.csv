@@ -1,0 +1,24 @@
+模块,工况,判据,当前证据,状态,待执行
+采样,两路同时384k或96k,输出200k或64k误差≤50ppm,fir.csv 100ms计数,SIM_ONLY,外部计数器测FSYNC和长记录
+重采样,宽100k起窄32k起,≥100dB且纹波≤0.02或0.01dB,fir.csv,SIM_PASS,在目标机比对定点向量
+通带,50Ω源相对1k,20Hz至20k±0.2dB至80k±0.5dB,flatness.csv,BOUND_ONLY,逐路扫频含带边和温漂
+幅度,80k 5Vpk,无削顶且ADC余量≥5%,ngspice.log,SIM_ONLY,检查两臂共模及THD
+整链高通,短源,若要求≤1.6Hz则未达,short.csv 2.13Hz,GAP,试3.3u和68u
+镜像,304–464k及76–116k与调制器附近,宽带折回≤−80dBc,frequency.csv,UNVERIFIED,等幅分段扫频测混叠
+阻抗,1k激励关,≥47kΩ,frequency.csv 不含监测,SIM_ONLY,上板串已知电阻测压降
+噪声,短接±5V激励关20Hz至20k,挑战20基础35µVrms,short.csv,UNVERIFIED,60秒PSD与时域交叉
+宽带噪声,短接20Hz至80k,≤50µVrms,short.csv,UNVERIFIED,重复上项并切换网络负载
+动态范围,低噪1k −60dBFS,≥100dB,无,UNVERIFIED,去基波残差折回满量程
+SINAD与ENOB,1k −1dBFS,低噪≥90dB且≥14.66bit宽≥85dB且≥13.8bit,无,UNVERIFIED,相干FFT保留谐波并报79k −3dBFS失真
+相位,同源20k及80k,≤0.5°及≤2°,phase_screen.csv,CONDITIONAL,配对后测交叉谱
+增益匹配,双路1k同源,校准后≤0.05dB,tolerance.csv,UNVERIFIED,交换通道消除线缆误差
+串扰,1k一路满幅另路短接,≤−90dB,无,UNVERIFIED,交换通道重测
+IEPE,双路2–24V负载,3.8–4.2mA且顺应≥24V,iepe_corners.csv,BOUND_ONLY,电子负载扫压测温
+插拔,3k并2n及开短路,屏蔽≥3秒目标5秒恢复另路不丢帧,hotplug.cir,PARTIAL,实物插拔记录两路标志
+过载,±10V短时及±30V限流含断电,无超限且恢复增益变化≤0.1%,off.log,BLOCKED,先验证隔离时序和钳位再上电测试
+千兆,Cat5e直连满采集8h,全双工1000M且3600万包无缺失无溢出,packet_check.csv,UNVERIFIED,抓包并读取DMA计数
+网络异常,断线乱序重复与额外流量,异常可记录且无死锁,packet_check.csv,PARTIAL,故障注入后重连
+恢复,损坏应用镜像,ROM与调试口可独立烧录复位启动,引脚表,UNVERIFIED,冷启动校验Flash
+电源,10.8–13.2V和0–50°C,时序合格无复位且结温降额,step.cir,UNVERIFIED,示波器捕获上掉电与热像
+功耗,千兆双路IEPE,≤7W,power_corners.csv 7.42W,GAP,分轨测电流与效率
+预算,单板最低采购支出,≤1000元目标850元,模块估计975.15,UNVERIFIED,按用户要求推迟逐项复价

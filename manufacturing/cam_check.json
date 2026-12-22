@@ -1,0 +1,53 @@
+{
+  "board_sha": "76ece85d10b7db8be3b0cbc44ad263f47172c9832e3c598032af8f66051e9c73",
+  "archive_sha": "af3f564c343e210354ef34c0bf8444bce83f61f5ddb0976648f936c0a0715a1a",
+  "positions_sha": "1a4b7ff285268d1b8a87b0880ba6bd2339abdbac8e37fb67a62c947f87ce3c02",
+  "positions": 586,
+  "names_with_supplier_suffix": [
+    [
+      "C1507",
+      "CL21A106KAYNNNE_C15850",
+      "CL21A106KAYNNNE"
+    ],
+    [
+      "C1508",
+      "CL21A106KAYNNNE_C15850",
+      "CL21A106KAYNNNE"
+    ],
+    [
+      "DC1501",
+      "PJ-102AH_C3096093",
+      "PJ-102AH"
+    ],
+    [
+      "H1402",
+      "PZ254V-11-03P_C492402",
+      "PZ254V-11-03P"
+    ]
+  ],
+  "net_aliases": {
+    "BIAS_ALERT_N": "NET_6",
+    "PATH0_REQUEST": "NET_10",
+    "NEG1_LATCH_N": "NET_17",
+    "VDD_MIPI_1P0": "NET_14",
+    "HV_BOOST_EN": "NET_8",
+    "RESET_3V3_N": "NET_7",
+    "VDDA_ADC_3P3": "NET_13",
+    "VDDA_ADC_1P8": "NET_12",
+    "NEG0_LATCH_N": "NET_16",
+    "PATH1_REQUEST": "NET_11",
+    "HV_WINDOW_OK": "NET_9",
+    "VDD_MIPI_1P8": "NET_15"
+  },
+  "nets": 351,
+  "pad_endpoints": 1747,
+  "thermal_vias": [
+    "U402_e47",
+    "U402_e48",
+    "U402_e49",
+    "U402_e50"
+  ],
+  "plated": 975,
+  "via_subset": 897,
+  "npth": 4
+}

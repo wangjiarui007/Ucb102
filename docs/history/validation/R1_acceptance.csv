@@ -1,0 +1,14 @@
+项目,工况,判据,状态,结果文件
+输入,TVS后26V及8.5W负载,保持8ms母线>7V并测稳压端无超限,MODEL_ONLY,R1_surge.log
+掉电,两路同时±30V且触点弹跳,线圈0.2ms内关断且5.2ms内常闭稳定并维持电源8ms,MODEL_ONLY,R1_loss.csv
+反例,电源只保持2ms,必须检出监测端超限且禁止该时序,EXPECTED_FAIL,R1_late.log
+独立电源损坏,5V_A短路或触点粘连,任何敏感脚均不超绝对额定,UNVERIFIED,R1_loss.csv
+负压,−30至30V两角及1µs跃变,LT3092跨压低于40V并核验器件连续SOA,MODEL_ONLY,R1_negative.log
+恒流,2至24V含监测分流,3.8至4.2mA并测50°C漏电,PARTIAL,R1_iepe.csv
+幅相,20Hz至20k及80k,幅差±0.2及±0.5dB且相差≤0.5及2度,MODEL_ONLY,R1_response.csv
+本底,10k档96kS每秒关激励短接60s,整机35µV基础及20µV挑战且单独记录ADC,UNVERIFIED,R1_noise.csv
+纹波,激励开关及偏置负载分组,分离相干杂散并核对功率谱积分,UNVERIFIED,R1_burst.csv
+降采样,Q31主机计算,200k输出纹波≤0.02dB且阻带≥100dB,SIM_PASS,R1_fir.csv
+目标机,千兆两路8h,连续3600万帧无缺失且无DMA溢出,UNVERIFIED,R1_tones.csv
+功耗,双路IEPE加千兆全开,输入功率≤7W,GAP,R1_power.csv
+预算,单板电子物料,已授权超过原限额按模块估算,ESTIMATE,../BOM/R1_budget.csv

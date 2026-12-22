@@ -1,0 +1,16 @@
+Copyright (c) 2026 wangjiarui007
+Source: https://github.com/wangjiarui007/Ucb102
+
+Original hardware design and corresponding manufacturing outputs:
+SPDX-License-Identifier: CERN-OHL-P-2.0
+See LICENSES/CERN-OHL-P-2.0.txt.
+
+Original documentation and reports:
+SPDX-License-Identifier: CC-BY-4.0
+See LICENSES/CC-BY-4.0.txt. Credit Ucb102 by wangjiarui007, link to
+the source and license, and indicate changes.
+
+Third-party component libraries, vendor metadata, trademarks and the
+EasyEDA format guide remain subject to their respective terms.
+The snapshot verification script is provided as part of the hardware
+source under CERN-OHL-P-2.0.

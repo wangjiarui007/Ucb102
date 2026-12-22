@@ -1,0 +1,10 @@
+rail,segment_count,min_width_mil,min_width_mm,max_width_mil
+BUS_HOLD,44,10,0.254,10
+5V_A,32,7,0.178,7
+3V3_A,59,5.12,0.13,10
+3V3_D,302,5.12,0.13,10
+1V2_PHY,76,5.12,0.13,10
+DCDC_DIG,44,5.12,0.13,5.12
+DCDC_ANA,47,5.12,0.13,5.12
+DCDC_LP,7,10,0.254,10
+DCDC_LN,7,10,0.254,10

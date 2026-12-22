@@ -1,0 +1,4 @@
+sensitive_net,layer,aggressor_net,aggressor_layer,overlap_mm
+AIN2,16,ADC_EN,17,0.287
+AIN2,16,PATH0_RDY,17,0.287
+AIN2,16,PATH1_RDY,17,0.203

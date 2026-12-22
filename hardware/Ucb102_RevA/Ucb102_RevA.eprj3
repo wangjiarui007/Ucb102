@@ -1,0 +1,330 @@
+{
+  "name": "Ucb102_RevA",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-13 16:07:37",
+  "updated_at": "2026-12-13 16:07:37",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "Ucb102 Rev.A — P15 / FUNCTIONAL_EQUIVALENT / engineering review",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "bc115aadc472a23d",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "b3c993f34eb32f86": {
+        "uuid": "b3c993f34eb32f86",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "ca326f1cfbb66fca": {
+        "uuid": "ca326f1cfbb66fca",
+        "name": "Schematic1",
+        "board": "b3c993f34eb32f86",
+        "source": "",
+        "version": "1797152316806",
+        "updateTime": 1797152316806
+      }
+    },
+    "sheets": {
+      "bc115aadc472a23d": {
+        "uuid": "bc115aadc472a23d",
+        "title": "00_系统索引",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "0da45e32af7dbeca": {
+        "uuid": "0da45e32af7dbeca",
+        "title": "01_输入与过压保护",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "6f419fc9414acd6f": {
+        "uuid": "6f419fc9414acd6f",
+        "title": "02_数字与预稳压",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 3,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "540f65b3e75b7089": {
+        "uuid": "540f65b3e75b7089",
+        "title": "03_模拟稳压与储能",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 4,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "20d3c4ecd25570b4": {
+        "uuid": "20d3c4ecd25570b4",
+        "title": "04_IEPE 激励",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 5,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "879f19f934b9c648": {
+        "uuid": "879f19f934b9c648",
+        "title": "05_CH0 模拟调理",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 6,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "6160dd4793238e65": {
+        "uuid": "6160dd4793238e65",
+        "title": "06_CH1 模拟调理",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 7,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "12fc36c0ac2bf4db": {
+        "uuid": "12fc36c0ac2bf4db",
+        "title": "07_ADC 与同步时钟",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 8,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "c1c9c1e3dba4c96e": {
+        "uuid": "c1c9c1e3dba4c96e",
+        "title": "08_电源域与接口",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 9,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "cb42645f887ba773": {
+        "uuid": "cb42645f887ba773",
+        "title": "09_数字跨域",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 10,
+        "source": "",
+        "version": "1797152316806",
+        "updateTime": 1797152316806
+      },
+      "e117a4b29aa5e941": {
+        "uuid": "e117a4b29aa5e941",
+        "title": "10_千兆以太网",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 11,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "d311d379fbb05874": {
+        "uuid": "d311d379fbb05874",
+        "title": "11_启动与恢复",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 12,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "437b6d99fe7df3db": {
+        "uuid": "437b6d99fe7df3db",
+        "title": "12_偏置与失电监测",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 13,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "ce1627cabf8c1fe9": {
+        "uuid": "ce1627cabf8c1fe9",
+        "title": "13_千兆隔离及线侧",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 14,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "ca4089c2081a5e35": {
+        "uuid": "ca4089c2081a5e35",
+        "title": "14_烧录与恢复接口",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 15,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "29dbc1c8226ff350": {
+        "uuid": "29dbc1c8226ff350",
+        "title": "15_入口及稳压续页",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 16,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "43013c2506d579f2": {
+        "uuid": "43013c2506d579f2",
+        "title": "16_本地储能与泄放",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 17,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "66c07a7f8831a2ae": {
+        "uuid": "66c07a7f8831a2ae",
+        "title": "17_主控电源与时基",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 18,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "ad0033ec55e5e7ef": {
+        "uuid": "ad0033ec55e5e7ef",
+        "title": "18_故障优先与电源顺序",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 19,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "bc18e31b69a01ed2": {
+        "uuid": "bc18e31b69a01ed2",
+        "title": "19_激励电源控制",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 20,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "f36cb0c8df44a032": {
+        "uuid": "f36cb0c8df44a032",
+        "title": "20_负压锁存与光耦驱动",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 21,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "c8b67628d623901d": {
+        "uuid": "c8b67628d623901d",
+        "title": "21_CH0 激励及输入保护",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 22,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "b2fc8dd8492b0717": {
+        "uuid": "b2fc8dd8492b0717",
+        "title": "22_CH1 激励及输入保护",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 23,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "511b6bb37d3ae1d4": {
+        "uuid": "511b6bb37d3ae1d4",
+        "title": "23_激励反馈及保护延时",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 24,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "b07b4ca51f32e53f": {
+        "uuid": "b07b4ca51f32e53f",
+        "title": "24_通路钳位及电源释放",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 25,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "91ac26c3c32e2c42": {
+        "uuid": "91ac26c3c32e2c42",
+        "title": "25_系统去耦及高压泄放",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 26,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      },
+      "e1931319a65d3060": {
+        "uuid": "e1931319a65d3060",
+        "title": "26_复位与安全互锁",
+        "schematic_uuid": "ca326f1cfbb66fca",
+        "zIndex": 27,
+        "source": "",
+        "version": "1797149661390",
+        "updateTime": 1797149661390
+      }
+    },
+    "pcbs": {
+      "5e06dbd6269c90f3": {
+        "uuid": "5e06dbd6269c90f3",
+        "title": "PCB1",
+        "board": "b3c993f34eb32f86",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797249138124",
+        "updateTime": 1797249138124
+      }
+    },
+    "panels": {
+      "f8d338e96e1d0a64": {
+        "uuid": "f8d338e96e1d0a64",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "bc115aadc472a23d",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
