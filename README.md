@@ -1,10 +1,21 @@
 # Ucb102 · 双通道同步 IEPE 采集卡
 
+[![MIT](https://img.shields.io/badge/license-MIT-126b56)](LICENSE)
+[![Rev.A P15](https://img.shields.io/badge/hardware-Rev.A%20P15-234770)](hardware/Ucb102_RevA/)
+![双通道](https://img.shields.io/badge/IEPE-2%20channels-965312)
+[![工程校验](https://github.com/wangjiarui007/Ucb102/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/wangjiarui007/Ucb102/actions/workflows/verify.yml)
+
 **Rev.A P15　|　双路 24 位　|　每通道最高 200 kS/s 输出目标　|　千兆以太网**
 
 Ucb102 面向机械振动、声学测量和双通道相位分析。两个 BNC 输入共用采样时钟，可同步记录激励与响应，或比较两个测点的振动信号。板载双路 IEPE 恒流源，为传感器提供独立激励。
 
 [电路与选型](docs/design.md) · [原生工程](hardware/Ucb102_RevA/Ucb102_RevA.eprj3) · [物料清单](manufacturing/BOM.csv) · [制造文件](manufacturing/) · [验证数据](validation/)
+
+| [正面 · Top](docs/images/top.png) | [背面 · Bottom](docs/images/bottom.png) |
+|:---:|:---:|
+| ![PCB 正面](docs/images/top.png) | ![PCB 背面](docs/images/bottom.png) |
+
+裸板图由 P15 Gerber 和钻孔文件渲染，背面按翻板视角显示。点击标题查看大图。
 
 ## 采集性能
 
@@ -32,6 +43,23 @@ Ucb102 面向机械振动、声学测量和双通道相位分析。两个 BNC �
 | 数据链路 | NXP i.MX RT1171 → RGMII → KSZ9031 → 1000BASE-T |
 | 供电与尺寸 | 12 V 直流独立供电，100 × 100 mm，六层 PCB |
 
+## 系统架构
+
+```mermaid
+flowchart TB
+    P["12 V 输入与保护"] --> E["升压、稳压与双路 IEPE 恒流源"]
+    P --> S["模拟与数字供电"]
+    E --> A["CH0 · BNC"]
+    E --> B["CH1 · BNC"]
+    A --> C["输入保护、交流耦合与调理 CH0"]
+    B --> D["输入保护、交流耦合与调理 CH1"]
+    C --> ADC["TLV320ADC6140 · 双通道同步采样"]
+    D --> ADC
+    ADC -->|SAI| MCU["i.MX RT1171"]
+    MCU -->|RGMII| PHY["KSZ9031"]
+    PHY --> LAN["1000BASE-T"]
+```
+
 ## 仿真与计算
 
 以下结果来自设计阶段的独立模型，便于复核模拟前端、通道匹配与数字滤波各自对性能的影响。
@@ -45,7 +73,7 @@ Ucb102 面向机械振动、声学测量和双通道相位分析。两个 BNC �
 
 ## 硬件工程
 
-![P15 布局检查图](validation/P15_inspection_overlay.png)
+[下载 P15.1 源文件与制造包](https://github.com/wangjiarui007/Ucb102/archive/refs/tags/rev-a-p15.1.zip) · [布局检查图](validation/P15_inspection_overlay.png) · [自动校验记录](https://github.com/wangjiarui007/Ucb102/actions)
 
 仓库包含 27 页可编辑原理图、PCB、制造文件和设计记录。采集固件需另行实现，可参考[数据帧与传输协议草案](docs/history/firmware_interface/network_protocol.md)。
 
@@ -57,7 +85,7 @@ Ucb102 面向机械振动、声学测量和双通道相位分析。两个 BNC �
     cd Ucb102
     python verify.py
 
-校验脚本仅需 Python 3.9 或更新版本，核对 27 页图纸索引、PCB 与制造包散列、Gerber 压缩文件、BOM 与 CPL 位号及已保存的 DRC、DFM 记录。它不会启动 EDA 或重新仿真。原始 P15 工程的默认页 ID 未登记，发布副本已将两个默认页字段指向 00_系统索引。原理图与 PCB 文件保持原样。
+校验脚本仅需 Python 3.9 或更新版本，核对 27 页图纸索引、PCB 与制造包散列、Gerber 压缩文件、BOM 与 CPL 位号、已保存的 DRC、DFM 记录及项目文档的本地链接。它不会启动 EDA 或重新仿真。原始 P15 工程的默认页 ID 未登记，发布副本已将两个默认页字段指向 00_系统索引。原理图与 PCB 文件保持原样。
 
 ## 制造与上电
 
@@ -68,4 +96,4 @@ Ucb102 面向机械振动、声学测量和双通道相位分析。两个 BNC �
 
 ## 授权
 
-原创硬件采用 [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt)，原创文档采用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)。署名及第三方材料范围见 [LICENSE](LICENSE)。
+本项目的原创硬件设计、文档和校验脚本采用 [MIT 许可证](LICENSE)。第三方元件库、厂商资料及工具说明见 [NOTICE](NOTICE)。

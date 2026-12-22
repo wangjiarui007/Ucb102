@@ -1,0 +1,14 @@
+Ucb102 Rev.A P15
+Copyright (c) 2026 wangjiarui007
+https://github.com/wangjiarui007/Ucb102
+
+The MIT license covers the project's original hardware design files,
+manufacturing outputs, documentation and verification script.
+
+Third-party component symbols, footprints, vendor metadata, trademarks,
+and the EasyEDA Pro format guide (eprj3-intro.md) remain subject to
+their respective owners' terms. No additional rights in third-party
+material are granted by this notice.
+
+The board previews are rendered from the P15 manufacturing data.
+The rev-a-p15 tag retains the license files included in that snapshot.

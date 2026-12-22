@@ -2,6 +2,8 @@
 import csv
 import hashlib
 import json
+import re
+from urllib.parse import unquote, urlsplit
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -56,3 +58,16 @@ check(drc["strict"] and drc["details"] == [], "saved DRC")
 dfm = rows(ROOT / "validation/dfm.csv")
 check(len(dfm) == 9 and all(r["Status"] == "PASS" for r in dfm), "saved DFM")
 print("PASS | P15 snapshot | 27 sheets | PCB + CAM hashes | 586 BOM/CPL refs | saved DRC/DFM")
+
+# Check repository-relative Markdown links, including images and badges.
+documents = [ROOT / "README.md", *sorted((ROOT / "docs").rglob("*.md"))]
+count = 0
+for document in documents:
+    for target in re.findall(r"\]\(([^)]+)\)", document.read_text(encoding="utf-8-sig")):
+        url = urlsplit(target)
+        if url.scheme or url.netloc or not url.path:
+            continue
+        path = (document.parent / unquote(url.path)).resolve()
+        check(path.is_relative_to(ROOT) and path.exists(), f"{document.name}: {target}")
+        count += 1
+print(f"PASS | {count} local links in {len(documents)} documents")
